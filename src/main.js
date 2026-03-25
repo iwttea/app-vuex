@@ -1,6 +1,7 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 import router from './router'
+import store from './store'
 
 // Vuetify
 import 'vuetify/styles'
@@ -13,12 +14,14 @@ const vuetify = createVuetify({
   components,
   directives,
   theme: {
-    defaultTheme: 'light',
+    defaultTheme: 'dark',
     themes: {
-      light: {
+      dark: {
         colors: {
-          primary: '#42b883',
-          secondary: '#35495e',
+          primary: '#E50914',
+          secondary: '#141414',
+          background: '#0F0F0F',
+          surface: '#1F1F1F',
         }
       }
     }
@@ -27,5 +30,6 @@ const vuetify = createVuetify({
 
 const app = createApp(App)
 app.use(router)
+app.use(store)
 app.use(vuetify)
 app.mount('#app')
